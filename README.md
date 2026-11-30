@@ -28,7 +28,7 @@ across my channels (an explainer series uploaded as Unlisted, plus weekly schedu
 
 ## Data and privacy
 
-See the [privacy policy](https://wiggyoats.github.io/wiggy-uploader/privacy.html). In short: tokens and all data
+See the [privacy policy](https://wiggyoats.github.io/wiggy-uploader/privacy.html) and [terms of service](https://wiggyoats.github.io/wiggy-uploader/terms.html). In short: tokens and all data
 stay on my computer, nothing is shared, and access can be revoked at any time from
 https://myaccount.google.com/permissions.
 
