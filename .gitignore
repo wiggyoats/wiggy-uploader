@@ -1,0 +1,6 @@
+client_secret*.json
+tokens/
+channels.json
+slots_*.json
+slots_*.lock
+__pycache__/

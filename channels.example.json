@@ -1,0 +1,6 @@
+{
+ "my-channel": [
+  {"if_title_contains": "tutorial", "footer": "\n\nMore tutorials: https://www.youtube.com/playlist?list=PL...", "playlists": ["PL..."]},
+  {"footer": "\n\nThanks for watching.", "playlists": []}
+ ]
+}
